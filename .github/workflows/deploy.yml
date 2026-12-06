@@ -40,9 +40,9 @@ jobs:
       - name: Build
         run: npm run build
         env:
-          # GitHub Pages project site: served from /campaign/ as an archived copy
-          BASE_PATH: /campaign/
-          SITE_URL: https://jonssmall.github.io/campaign/
+          # GitHub Pages project site: served from /anthony-colucci/ as an archived copy
+          BASE_PATH: /anthony-colucci/
+          SITE_URL: https://jonssmall.github.io/anthony-colucci/
           ROBOTS: noindex,nofollow
       - name: Setup Pages
         uses: actions/configure-pages@v5
